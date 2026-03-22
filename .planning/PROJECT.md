@@ -28,11 +28,11 @@ A borrower can reliably control all debts month by month from one dashboard with
 
 ## Context
 
-The project targets people managing complex personal debt portfolios that mix standard loans and custom obligations. The priority is practical control and visibility over debt status rather than advanced optimization in v1. The intended implementation stack is Next.js (React) frontend, FastAPI backend, and MongoDB via PyMongo.
+The project targets people managing complex personal debt portfolios that mix standard loans and custom obligations. The priority is practical control and visibility over debt status rather than advanced optimization in v1. The intended implementation stack is Next.js (React) frontend, Flask backend, and MongoDB via PyMongo.
 
 ## Constraints
 
-- **Tech stack**: Next.js frontend + FastAPI backend + MongoDB/PyMongo — Explicit implementation preference.
+- **Tech stack**: Next.js frontend + Flask backend + MongoDB/PyMongo — Explicit implementation preference.
 - **Scope**: Single-user product for v1 — Keeps architecture and UX focused on core debt tracking.
 - **Performance**: Fast API interactions for debt updates and views — Frequent monthly updates need responsive flows.
 
@@ -40,10 +40,10 @@ The project targets people managing complex personal debt portfolios that mix st
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Use FastAPI (not Flask) for backend | Better alignment with modern async API patterns and validation for this project | — Pending |
+| Use Flask for backend API | Explicit project preference with a simple, proven backend model | — Pending |
 | Prioritize debt tracking over payoff optimization in v1 | Core user need is dependable tracking before advanced planning features | — Pending |
 | Build as single-user in v1 | Reduces auth/permissions complexity and accelerates delivery of core value | — Pending |
 | Use built-in calculation formulas for debt handling | Keeps monthly tracking consistent and reduces manual errors | — Pending |
 
 ---
-*Last updated: 2026-03-22 after initialization*
+*Last updated: 2026-03-22 after stack clarification*
