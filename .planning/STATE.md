@@ -23,3 +23,9 @@
 ## Next Action
 
 Begin phase planning/execution from Phase 1 in roadmap order.
+
+## Session Resume
+
+- Stopped at: Phase 1 context gathered
+- Resume file: `.planning/phases/01-debt-accounts/01-CONTEXT.md`
+- Recommended next command: `$gsd-plan-phase 1`
