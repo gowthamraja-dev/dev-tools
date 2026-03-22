@@ -70,27 +70,27 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| DEBT-01 | TBD | Pending |
-| DEBT-02 | TBD | Pending |
-| DEBT-03 | TBD | Pending |
-| MNTH-01 | TBD | Pending |
-| MNTH-02 | TBD | Pending |
-| MNTH-03 | TBD | Pending |
-| CALC-01 | TBD | Pending |
-| CALC-02 | TBD | Pending |
-| CALC-03 | TBD | Pending |
-| DASH-01 | TBD | Pending |
-| DASH-02 | TBD | Pending |
-| YEAR-01 | TBD | Pending |
-| YEAR-02 | TBD | Pending |
-| RELY-01 | TBD | Pending |
-| RELY-02 | TBD | Pending |
+| DEBT-01 | Phase 1: Debt Accounts | Planned |
+| DEBT-02 | Phase 1: Debt Accounts | Planned |
+| DEBT-03 | Phase 1: Debt Accounts | Planned |
+| MNTH-01 | Phase 2: Monthly Tracking | Planned |
+| MNTH-02 | Phase 2: Monthly Tracking | Planned |
+| MNTH-03 | Phase 2: Monthly Tracking | Planned |
+| CALC-01 | Phase 3: Calculations | Planned |
+| CALC-02 | Phase 3: Calculations | Planned |
+| CALC-03 | Phase 3: Calculations | Planned |
+| DASH-01 | Phase 4: Dashboard | Planned |
+| DASH-02 | Phase 4: Dashboard | Planned |
+| YEAR-01 | Phase 5: Yearly Reporting | Planned |
+| YEAR-02 | Phase 5: Yearly Reporting | Planned |
+| RELY-01 | Phase 6: Reliability | Planned |
+| RELY-02 | Phase 6: Reliability | Planned |
 
 **Coverage:**
 - v1 requirements: 15 total
-- Mapped to phases: 0
-- Unmapped: 15 ⚠️
+- Mapped to phases: 15
+- Unmapped: 0 ✅
 
 ---
 *Requirements defined: 2026-03-22*
-*Last updated: 2026-03-22 after initial definition*
+*Last updated: 2026-03-22 after roadmap traceability mapping*
